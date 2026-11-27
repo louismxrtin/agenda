@@ -1,0 +1,296 @@
+{
+  "event": "Pearson National Teaching Awards 2026",
+  "date": "2026-11-28",
+  "venue": "The Brewery, London",
+  "client": "Pearson (via Encore)",
+  "host": "Gaby Roslin",
+  "schedule": [
+    {
+      "section": "Pre-show",
+      "start": "18:40",
+      "duration": 20,
+      "title": "Doors, holding music & VoG calls",
+      "desc": "Holding slide loop. 20 minutes for guests to load in.",
+      "items": [
+        "18:50 VoG - awards commence in 10 minutes",
+        "18:55 VoG - awards commence in 5 minutes",
+        "18:58 VoG - health & safety (no planned fire drills; nearest exit; phones to silent)",
+        "18:59 VoG - welcomes host to stage: Gaby Roslin"
+      ]
+    },
+    {
+      "section": "Welcome",
+      "start": "19:00",
+      "duration": 5,
+      "title": "Welcome & opening",
+      "slides": "Slide 1",
+      "people": [{ "name": "Gaby Roslin", "role": "Host", "org": "Stage Left Lectern" }],
+      "script": "Good evening and a very warm welcome to the Pearson National Teaching Awards 2026. It is a real privilege to be back - my fourth year - celebrating the life-changing work that takes place in education across the UK.\n\nThis evening is about celebrating all 99 Silver winners across 16 categories. Tonight we present the 9 remaining Teaching Awards categories following the coverage on BBC The One Show last week, with awards presented between each course.\n\nBefore we get the evening underway, let me welcome to the stage the Chair of the Teaching Awards Trust - Professor Toby Salt.",
+      "cues": [
+        { "t": "GABY", "text": "Personalise the glamour/venue line and the teacher she would like to thank.", "pre": true },
+        { "t": "19:04", "text": "Presenter collect: Professor Toby Salt from Table 3 to stage right (for 19:05)." }
+      ]
+    },
+    {
+      "section": "Welcome",
+      "start": "19:05",
+      "duration": 5,
+      "title": "Welcome speech: Professor Toby Salt",
+      "slides": "Slide 2",
+      "people": [{ "name": "Professor Toby Salt", "role": "Chair", "org": "Teaching Awards Trust", "mic": "Stage Right" }],
+      "script": "Toby's speech (3 mins). Hands to Gaby, who introduces Sharon Hague, CEO of Pearson UK.",
+      "cues": [
+        { "t": "19:09", "text": "Presenter collect: Sharon Hague from Table 3 to stage right (for 19:10)." }
+      ]
+    },
+    {
+      "section": "Welcome",
+      "start": "19:10",
+      "duration": 5,
+      "title": "Welcome speech: Sharon Hague",
+      "slides": "Slide 4",
+      "people": [{ "name": "Sharon Hague", "role": "CEO", "org": "Pearson UK", "mic": "Stage Right" }],
+      "script": "Sharon's speech (3 mins)."
+    },
+    {
+      "section": "Dinner",
+      "start": "19:15",
+      "duration": 0,
+      "title": "Thank you & break for starter",
+      "slides": "Slide 5",
+      "people": [{ "name": "Gaby Roslin", "role": "Host", "org": "Stage Left Lectern" }],
+      "script": "Thank you Toby and Sharon. Before the awards and a reminder of The One Show coverage, we will let you have some food and a chat - back shortly. (30 secs)"
+    },
+    {
+      "section": "Dinner",
+      "start": "19:15",
+      "duration": 40,
+      "title": "Starter served",
+      "type": "break",
+      "desc": "Holding slide loop. Allow 40 mins.",
+      "items": [
+        "19:50 VoG - awards commence in 5 minutes",
+        "19:54 VoG - welcomes host back: Gaby Roslin"
+      ]
+    },
+    {
+      "section": "One Show",
+      "start": "19:55",
+      "duration": 13,
+      "title": "One Show round-up",
+      "slides": "Slides 5-14",
+      "people": [{ "name": "Gaby Roslin", "role": "Host", "org": "Stage Left Lectern" }],
+      "script": "Welcome back. With the help of BBC One's The One Show, the awards have been taken into homes across the country. First a round-up of the Silver winners shortlisted in those 7 categories, then the Gold winners... and now a short film to remind us of our One Show Gold winners.",
+      "items": [
+        "19:55 Silver winners montage - play 'Silver' themed music, slides 6-12 (10 sec per slide)",
+        "19:56 Gold winners in each category - slide 13",
+        "19:57-20:08 One Show Montage clip (approx 11 mins) - slide 14"
+      ]
+    },
+    {
+      "section": "One Show",
+      "start": "20:08",
+      "duration": 7,
+      "title": "Audience chats (roving mic)",
+      "slides": "Slide 15",
+      "desc": "Roving mic managed by Blackberry Events and taken to the relevant person. Roaming camera.",
+      "people": [
+        { "name": "Gaby Roslin", "role": "Host", "org": "Stage Left Lectern" },
+        { "name": "Jo Vaughan-Jones", "role": "Head of The One Show, BBC", "org": "Table 3", "mic": "HH 1" },
+        { "name": "Lewis Richards", "role": "Gold Winner, Teaching Assistant of the Year", "org": "Table 15", "mic": "HH 2" },
+        { "name": "Sumayya Patel", "role": "Gold Winner, Headteacher of the Year (Primary)", "org": "Table 23", "mic": "HH 1" },
+        { "name": "Dawn Ferdinand", "role": "Volunteer judge", "org": "Table 23", "mic": "HH 1" }
+      ],
+      "script": "Congratulations to all the Gold winners featured on The One Show - please stand so we can applaud you. We will try to speak to a few people in the audience: Jo (BBC), Lewis (Table 15), Sumayya (Table 23) and Dawn (Table 23).",
+      "cues": [
+        { "t": "20:10", "text": "Presenter collect: Georgia Gould OBE MP from Table 3 to stage right (for 20:15).", "pre": true }
+      ]
+    },
+    {
+      "section": "Awards - Course 1",
+      "start": "20:15",
+      "duration": 10,
+      "title": "Award 1: Further Education Team of the Year",
+      "slides": "Slides 16-20",
+      "people": [{ "name": "Georgia Gould OBE MP", "role": "Minister of State for School Standards", "mic": "Stage Right" }],
+      "winner": { "name": "The Foundation Learning Team, Barnsley College", "table": "Table 57" },
+      "script": "The first award of the night. We are honoured to welcome Georgia Gould OBE MP, Minister of State for School Standards. The award for Further Education Team of the Year is sponsored by the Department for Education. Let's look at the Silver winners... Minister, please make the announcement.\n\nThe winner is The Foundation Learning Team from Barnsley College. Film (2 mins), then team to stage - Stage Handheld.",
+      "cues": [
+        { "t": "20:22", "text": "Winner collect: Foundation Learning Team from Table 57 to stage right (MR)." },
+        { "t": "20:23", "text": "Presenter collect: Dr Tesca Bennett from Table 6 to stage right (for 20:25).", "pre": true },
+        { "t": "20:25", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 1",
+      "start": "20:25",
+      "duration": 5,
+      "title": "Award 2: Headteacher of the Year in a Secondary School",
+      "slides": "Slides 21-24",
+      "people": [{ "name": "Dr Tesca Bennett", "role": "Trustee", "org": "Teaching Awards Trust", "mic": "Stage Right" }],
+      "winner": { "name": "Jonathan Bland, The Stanway School", "table": "Table 22" },
+      "script": "A leadership award - Headteacher of the Year in a Secondary School. Please welcome Dr Tesca Bennett, Trustee of the Teaching Awards Trust. Silver winners slide... Tesca announces the Gold winner.\n\nThe winner is Jonathan Bland from The Stanway School. Film (2 mins), then to stage - Stage Handheld.",
+      "cues": [
+        { "t": "20:27", "text": "Winner collect: Jonathan Bland from Table 22 to stage right (MR)." },
+        { "t": "20:28", "text": "Presenter collect: Les Hopper from Table 2 to stage right (for 20:30).", "pre": true },
+        { "t": "20:30", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 1",
+      "start": "20:30",
+      "duration": 5,
+      "title": "Award 3: Transformational Use of Digital Technology",
+      "slides": "Slides 25-28",
+      "people": [{ "name": "Les Hopper", "role": "Senior Product Director", "org": "Pearson", "mic": "Stage Right" }],
+      "winner": { "name": "Westbourne School", "table": "Table 32" },
+      "script": "The award for Transformational Use of Digital Technology, presented by Les Hopper, Senior Product Director at Pearson, the headline sponsor. Silver winners slide... Les announces the winner.\n\nThe winner is Westbourne School. Film (2 mins), then team to stage - Stage Handheld.",
+      "cues": [
+        { "t": "20:32", "text": "Winner collect: Westbourne School from Table 32 to stage right (MR)." },
+        { "t": "20:33", "text": "Presenter collect: Freddie Whittaker from Table 1 to stage right (for 20:35).", "pre": true },
+        { "t": "20:35", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 1",
+      "start": "20:35",
+      "duration": 5,
+      "title": "Award 4: Teacher of the Year in a Primary School",
+      "slides": "Slides 29-32",
+      "people": [{ "name": "Freddie Whittaker", "role": "Editor", "org": "Schools Week", "mic": "Stage Right" }],
+      "winner": { "name": "Francesca Robinson, St Mary's C of E Primary School", "table": "Table 47" },
+      "script": "One more award before the main course - Teacher of the Year in a Primary School, presented by Freddie Whittaker, Editor of Schools Week (media partner). Silver winners slide... Freddie announces the winner.\n\nThe winner is Francesca Robinson from St Mary's C of E Primary School. Film (2 mins), then to stage - Stage Handheld. Then break for main course.",
+      "cues": [
+        { "t": "20:37", "text": "Winner collect: Francesca Robinson from Table 47 to stage LEFT (MR)." },
+        { "t": "20:40", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Dinner",
+      "start": "20:40",
+      "duration": 45,
+      "title": "Main course served",
+      "type": "break",
+      "desc": "Holding slide loop. 45 mins.",
+      "items": [
+        "21:20 VoG - awards commence in 5 minutes",
+        "21:23 Presenter collect: Rachel Johnson from Table 7 to stage right (for 21:25)",
+        "21:25 VoG - welcomes host back: Gaby Roslin"
+      ]
+    },
+    {
+      "section": "Awards - Course 2",
+      "start": "21:25",
+      "duration": 5,
+      "title": "Award 5: School or College Partnership of the Year",
+      "slides": "Slides 33-36",
+      "people": [{ "name": "Rachel Johnson", "role": "CEO", "org": "PiXL", "mic": "Stage Right" }],
+      "winner": { "name": "Tees Valley Education (PLACE Project)", "table": "Table 17" },
+      "script": "Welcome back. School or College Partnership of the Year, presented by Rachel Johnson, CEO of PiXL. Silver winners slide... Rachel announces the winner.\n\nThe winner is Tees Valley Education, for the PLACE Project. Film (2 mins), then team to stage - Stage Handheld.",
+      "cues": [
+        { "t": "21:27", "text": "Winner collect: Tees Valley Education from Table 17 to stage LEFT (MR)." },
+        { "t": "21:28", "text": "Presenter collect: Freya Thomas Monk from Table 2 to stage right (for 21:30).", "pre": true },
+        { "t": "21:30", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 2",
+      "start": "21:30",
+      "duration": 5,
+      "title": "Award 6: Teacher of the Year in a Secondary School",
+      "slides": "Slides 37-40",
+      "people": [{ "name": "Freya Thomas Monk", "role": "Managing Director", "org": "Pearson", "mic": "Stage Right" }],
+      "winner": { "name": "Shelley McCrory, Saint Ambrose College", "table": "Table 37" },
+      "script": "Teacher of the Year in a Secondary School, presented by Freya Thomas Monk, Managing Director at Pearson. Silver winners slide... Freya announces the winner.\n\nThe winner is Shelley McCrory from Saint Ambrose College. Film (2 mins), then to stage - Stage Handheld.",
+      "cues": [
+        { "t": "21:32", "text": "Winner collect: Shelley McCrory from Table 37 to stage LEFT (MR)." },
+        { "t": "21:33", "text": "Presenter collect: Katherine Fidler from Table 1 to stage right (for 21:35).", "pre": true },
+        { "t": "21:35", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 2",
+      "start": "21:35",
+      "duration": 5,
+      "title": "Award 7: Making a Difference - Primary School of the Year",
+      "slides": "Slides 41-44",
+      "people": [{ "name": "Katherine Fidler", "role": "Special Projects Commissioning Editor", "org": "The Sunday Times", "mic": "Stage Right" }],
+      "winner": { "name": "Malmesbury Primary School", "table": "Table 26" },
+      "script": "Making a Difference - Primary School of the Year, presented by Katherine Fidler, Special Projects Commissioning Editor at The Sunday Times (media partner and sponsor). Silver winners slide... Katherine announces the Gold winner.\n\nThe winner is Malmesbury Primary School. Film (2 mins), then team to stage - Stage Handheld.",
+      "cues": [
+        { "t": "21:37", "text": "Winner collect: Malmesbury Primary School from Table 26 to stage LEFT (MR)." },
+        { "t": "21:38", "text": "Presenter collect: Joshua Cronin from Table 6 to stage right (for 21:40).", "pre": true },
+        { "t": "21:40", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 2",
+      "start": "21:40",
+      "duration": 5,
+      "title": "Award 8: Making a Difference - Secondary School of the Year",
+      "slides": "Slides 45-48",
+      "people": [{ "name": "Joshua Cronin", "role": "Education Partnerships Director", "org": "Step Into Teaching", "mic": "Stage Right" }],
+      "winner": { "name": "Landau Forte College", "table": "Table 11 - no need to collect early" },
+      "script": "Making a Difference - Secondary School of the Year, presented by Joshua Cronin, Education Partnerships Director at Step Into Teaching (sponsor). Silver winners slide... Joshua announces the winner.\n\nThe winner is Landau Forte College. Film (2 mins), then team to stage - Stage Handheld.",
+      "cues": [
+        { "t": "21:43", "text": "Presenter collect: Simon Ridley CB from Table 4 to stage right (for 21:45).", "pre": true },
+        { "t": "21:45", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Awards - Course 2",
+      "start": "21:45",
+      "duration": 5,
+      "title": "Award 9: Lifetime Achievement",
+      "slides": "Slides 49-52",
+      "people": [{ "name": "Simon Ridley CB", "role": "Permanent Secretary", "org": "Department for Education", "mic": "Stage Right" }],
+      "winner": { "name": "Linda Magrath OBE, The Laurus Trust", "note": "Linda unable to attend - accepted by Martin Vevers, CEO of The Laurus Trust (Table 39)" },
+      "script": "Our final category - Lifetime Achievement. Please welcome Simon Ridley CB, Permanent Secretary at the Department for Education. Silver winners slide... Simon announces the winner.\n\nThe winner is Linda Magrath OBE from The Laurus Trust. Linda cannot be here, so her colleague Martin Vevers (CEO, The Laurus Trust) accepts on her behalf. Film (2 mins), then Martin to stage - Stage Handheld.",
+      "cues": [
+        { "t": "21:40", "text": "Winner collect: Martin (for Linda Magrath) from Table 39 to stage right (MR)." },
+        { "t": "21:48", "text": "Presenter collect: Vanessa Nicholls from Table 4 to stage right (for 21:50).", "pre": true },
+        { "t": "21:50", "text": "Winner to Media Room (Upper Sugar Room) - MR." }
+      ]
+    },
+    {
+      "section": "Special award",
+      "start": "21:50",
+      "duration": 5,
+      "title": "Lord David Puttnam Award for Lifetime Contribution to Education",
+      "slides": "Slides 53-54",
+      "people": [
+        { "name": "Vanessa Nicholls", "role": "Chief Strategy & Delivery Officer, Nord Anglia Education", "mic": "Stage Right" },
+        { "name": "Lord Michael Barber of Chittlehampton", "role": "Recipient", "org": "Table 3 - no early collect", "mic": "Stage Right" }
+      ],
+      "script": "That brings us to the end of the 2026 presentation, but one last special award - the Lord David Puttnam Award for Lifetime Contribution to Education, awarded by the board of the Teaching Awards Trust. Presenting the 2026 award: Vanessa Nicholls, Chief Strategy & Delivery Officer, Nord Anglia Education (speech, 2 mins).\n\nRecipient: Lord Michael Barber of Chittlehampton speaks (2 mins)."
+    },
+    {
+      "section": "Close",
+      "start": "21:55",
+      "duration": 5,
+      "title": "Close of awards",
+      "slides": "Slide 55",
+      "people": [{ "name": "Gaby Roslin", "role": "Host", "org": "Stage Left Lectern" }],
+      "script": "Thank you, Lord Michael. What a fantastic selection of winners - and all 99 Silver winners, you inspire the nation's children every day. Enter someone for next year or Thank a Teacher at www.teachingawards.com - the 2027 Awards are open.\n\nNow we serve dessert, then downstairs for the after-party, paid bar and dancing till midnight.",
+      "cues": [
+        { "t": "GOLD", "text": "All 2026 Gold Winners to the stage for a group winner photo before the dancing starts." }
+      ]
+    },
+    {
+      "section": "After dinner",
+      "start": "22:00",
+      "duration": 30,
+      "title": "Dessert and coffee served",
+      "type": "break",
+      "desc": "Music."
+    },
+    {
+      "section": "After dinner",
+      "start": "22:30",
+      "duration": 90,
+      "title": "After-party and bar open",
+      "type": "break",
+      "desc": "Downstairs - paid bar and dancing. Event closes 00:00."
+    }
+  ]
+}
